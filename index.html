@@ -1,29 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deepak Prajapati | Portfolio</title>
 
-    <!-- CSS File -->
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Deepak Prajapati | AI Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 
     <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
     <link rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 </head>
 <body>
 
-    <!-- ================= NAVBAR ================= -->
+<!-- ==========================
+        AI LOADING SCREEN
+========================== -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <h1 class="loader-logo">DP.</h1>
+
+        <p id="loading-text">
+            Initializing AI...
+        </p>
+
+        <div class="loading-bar">
+
+            <div class="loading-fill"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="scroll-progress"></div>
+
+<header>
 
     <nav class="navbar">
 
-        <div class="logo">Deepak.</div>
+        <!-- Logo -->
 
-        <ul class="nav-links">
+        <a href="#" class="logo">
+
+            <span>DP.</span>
+
+        </a>
+
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <!-- Navigation -->
+
+        <ul class="nav-menu">
 
             <li><a href="#home">Home</a></li>
 
@@ -33,133 +81,629 @@
 
             <li><a href="#projects">Projects</a></li>
 
+            <li><a href="#education">Education</a></li>
+
             <li><a href="#contact">Contact</a></li>
 
         </ul>
 
+        <!-- Right Side -->
+
+        <div class="nav-right">
+
+            <a href="resume/Deepak_Prajapati_Resume.pdf"
+                class="resume-btn"
+                target="_blank">
+
+                Resume
+
+            </a>
+
+            <button class="theme-btn">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+        </div>
+
     </nav>
 
-    <!-- ================= HERO SECTION ================= -->
+</header>
 
-    <section id="home" class="hero">
+<main>
 
-        <div class="hero-text">
+<section id="home" class="hero">
 
-            <h3>Hello, I'm</h3>
+    <!-- Left Side -->
 
-            <h1>Deepak Prajapati</h1>
+    <div class="hero-content">
 
-            <h2>Python Developer | AI Enthusiast</h2>
-
-            <p>
-                I build AI assistants, websites and automation projects
-                using Python and modern web technologies.
-            </p>
-
-            <a href="#" class="btn">Download Resume</a>
-
-        </div>
-
-        <div class="hero-image">
-
-            <img src="images/profile.jpg" alt="Profile Photo">
-
-        </div>
-
-    </section>
-
-    <!-- ================= ABOUT ================= -->
-
-    <section id="about">
-
-        <h2>About Me</h2>
-
-        <p>
-            I am a BCA student passionate about Python,
-            Artificial Intelligence and Web Development.
-            My goal is to become an AI Engineer and build
-            impactful software.
+        <p class="hero-greeting">
+            👋 Hello, I'm
         </p>
 
-    </section>
+        <h1 class="hero-title">
 
-    <!-- ================= SKILLS ================= -->
+            Deepak Prajapati
 
-    <section id="skills">
+        </h1>
 
-        <h2>Skills</h2>
+        <h2 class="hero-role">
 
-        <div class="skill">Python</div>
+            <span id="typing-text"></span>
+            <span class="cursor">|</span>
 
-        <div class="skill">HTML</div>
+        </h2>
 
-        <div class="skill">CSS</div>
+        <p class="hero-description">
 
-        <div class="skill">JavaScript</div>
+            I build AI-powered software,
+            modern websites and automation
+            projects using Python and modern
+            web technologies.
 
-    </section>
+        </p>
 
-    <!-- ================= PROJECTS ================= -->
+        <div class="hero-buttons">
 
-    <section id="projects">
+            <a href="#contact" class="btn primary-btn">
 
-        <h2>Projects</h2>
+                Hire Me
+
+            </a>
+
+            <a href="resume/Deepak_Prajapati_Resume.pdf"
+                class="btn secondary-btn"
+                target="_blank">
+
+                Download Resume
+
+            </a>
+
+        </div>
+
+        <button class="ai-btn">
+
+            🤖 Meet My AI Assistant
+
+        </button>
+
+    </div>
+
+    <!-- Right Side -->
+
+    <div class="hero-image">
+
+        <div class="profile-card">
+
+            <div class="profile-image">
+
+                <img src="assets/images/profile.jpg" alt="Deepak Prajapati">
+
+            </div>
+
+            <h3>
+
+                Deepak Prajapati
+
+            </h3>
+
+            <p>
+
+                AI Developer
+
+            </p>
+
+            <span class="status">
+
+                🟢 Available for Work
+
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="about" class="about reveal">
+
+    <div class="about-container">
+
+        <!-- Left -->
+
+        <div class="about-image">
+
+            <img src="assets/images/profile.jpg" alt="Deepak Prajapati">
+
+        </div>
+
+        <!-- Right -->
+
+        <div class="about-content">
+
+            <h2 class="section-title">About Me</h2>
+
+            <h3>AI Developer & Python Programmer</h3>
+
+            <p>
+                Hi, I'm Deepak Prajapati, a BCA student and passionate AI Developer.
+                I enjoy building AI assistants, automation tools, and modern responsive
+                websites. My goal is to become an AI Engineer and create intelligent
+                software that solves real-world problems.
+            </p>
+
+            <div class="about-info">
+
+                <div class="info-card">
+                    <h4>10+</h4>
+                    <p>Projects</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>5+</h4>
+                    <p>Technologies</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>AI</h4>
+                    <p>Focused</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= Skills ================= -->
+
+<section id="skills" class="skills reveal">
+
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <i class="fa-brands fa-python"></i>
+            <h3>Python</h3>
+            <p>AI, Automation & Backend Development</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML5</h3>
+            <p>Modern Semantic Web Design</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS3</h3>
+            <p>Responsive & Premium UI Design</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Interactive Websites & DOM</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects" class="projects reveal">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <p class="section-subtitle">
+        Some of my best projects built using AI & Modern Web Technologies.
+    </p>
+
+    <div class="projects-container">
+
+        <!-- Project 1 -->
 
         <div class="project-card">
+
+            <div class="project-image">
+
+                <img src="assets/images/hanuman-ai.jpg"
+                    alt="Hanuman AI Assistant">
+
+            </div>
 
             <h3>Hanuman AI Assistant</h3>
 
-            <p>Voice assistant built with Python.</p>
+            <p>
+                A Python-based AI voice assistant that understands voice commands,
+                responds intelligently, and automates everyday desktop and web tasks.
+            </p>
+
+            <div class="tech-stack">
+
+                <span>Python</span>
+
+                <span>AI</span>
+
+                <span>Speech</span>
+
+            </div>
+
+            <div class="project-buttons">
+
+                <a href="https://github.com/deepakprajapati6742156-lang/hanuman-ai-assistant"
+                    class="project-btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="https://github.com/deepakprajapati6742156-lang/hanuman-ai-assistant"
+                    class="project-btn live"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View Project
+                </a>
+
+            </div>
 
         </div>
 
+        <!-- Project 2 -->
+
         <div class="project-card">
+
+            <div class="project-image">
+                <img src="assets/images/portfolio.jpg" alt="Portfolio Website">
+            </div>
 
             <h3>Portfolio Website</h3>
 
-            <p>Responsive personal portfolio.</p>
+            <p>
+                A modern AI-themed personal portfolio website designed to showcase
+                my skills, projects, education, and journey as a future AI Engineer.
+            </p>
+
+            <div class="tech-stack">
+
+                <span>HTML</span>
+
+                <span>CSS</span>
+
+                <span>JavaScript</span>
+
+            </div>
+
+            <div class="project-buttons">
+
+                <a href="https://github.com/deepakprajapati6742156-lang/deepak-ai-portfolio"
+                    class="project-btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="https://deepakprajapati6742156-lang.github.io/deepak-ai-portfolio/"
+                    class="project-btn live"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Live
+                </a>
+
+            </div>
 
         </div>
+
+        <!-- Project 3 -->
 
         <div class="project-card">
 
-            <h3>To-Do List App</h3>
+            <div class="project-image">
 
-            <p>Task manager using HTML CSS JavaScript.</p>
+                <img src="assets/images/todo.jpg"
+                    alt="To Do App">
+
+            </div>
+
+            <h3>To-Do App</h3>
+
+            <p>
+                A responsive task management application
+                with modern UI.
+            </p>
+
+            <div class="tech-stack">
+
+                <span>HTML</span>
+
+                <span>CSS</span>
+
+                <span>JavaScript</span>
+
+            </div>
+
+            <div class="project-buttons">
+
+                <a href="#" class="project-btn">
+                    GitHub
+                </a>
+
+                <a href="#" class="project-btn live">
+                    Live
+                </a>
+
+            </div>
 
         </div>
 
-    </section>
+    </div>
 
-    <!-- ================= CONTACT ================= -->
+</section>
 
-    <section id="contact">
+<section id="education" class="education reveal">
 
-        <h2>Contact Me</h2>
+    <h2 class="section-title">Education & Journey</h2>
 
-        <form>
+    <p class="section-subtitle">
+        My learning journey towards becoming an AI Engineer.
+    </p>
 
-            <input type="text" placeholder="Your Name">
+    <div class="timeline">
 
-            <input type="email" placeholder="Your Email">
+        <div class="timeline-item">
 
-            <textarea placeholder="Your Message"></textarea>
+            <div class="timeline-dot"></div>
 
-            <button type="submit">Send</button>
+            <div class="timeline-content">
+
+                <h3>2025</h3>
+
+                <h4>Bachelor of Computer Applications (BCA)</h4>
+
+                <p>
+                    Started my BCA journey and learned programming fundamentals.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+
+                <h3>2026</h3>
+
+                <h4>Python & Web Development</h4>
+
+                <p>
+                    Started learning Python, HTML, CSS and JavaScript.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+
+                <h3>2026</h3>
+
+                <h4>Hanuman AI Project</h4>
+
+                <p>
+                    Building my own AI Voice Assistant and premium portfolio.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+
+                <h3>Future</h3>
+
+                <h4>AI Engineer</h4>
+
+                <p>
+                    My goal is to work as an AI Engineer and build intelligent software.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact" class="contact reveal">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <p class="section-subtitle">
+        Let's build something amazing together.
+    </p>
+
+    <div class="contact-container">
+
+        <!-- Left -->
+
+        <div class="contact-info">
+
+            <div class="contact-card">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h3>Email</h3>
+                    <p>
+                        <a href="mailto:deepakprajapati6742156@gmail.com">
+                            deepakprajapati6742156@gmail.com
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <h3>Phone</h3>
+                    <p>
+                        <a href="tel:+919695142437">
+                            +91 9695142437
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h3>Location</h3>
+                    <p>India, Uttar Pradesh, Azamgarh</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Right -->
+
+        <form
+            class="contact-form"
+            action="https://formspree.io/f/mljrgbjk"
+            method="POST">
+        
+            <input type="text" name="name" placeholder="Your Name" required>
+
+            <input type="email" name="email" placeholder="Your Email" required>
+
+            <textarea
+                name="message"
+                rows="6"
+                placeholder="Your Message"
+                required></textarea>
+
+            <button type="submit" class="primary-btn">
+                Send Message
+            </button>
 
         </form>
 
-    </section>
+    </div>
 
-    <!-- ================= FOOTER ================= -->
+</section>
 
-    <footer>
+</main>
 
-        <p>© 2026 Deepak Prajapati | All Rights Reserved</p>
+<footer class="footer">
 
-    </footer>
+    <h2>Deepak Prajapati</h2>
 
-    <script src="script.js"></script>
+    <p>AI Developer | Python Developer | Future AI Engineer</p>
+
+    <div class="social-links">
+
+        <a href="https://github.com/deepakprajapati6742156-lang/hanuman-ai-assistant"
+            target="_blank"
+            rel="noopener noreferrer">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/deepak-prajapati-97173b398"
+            target="_blank"
+            rel="noopener noreferrer">
+            <i class="fab fa-linkedin"></i>
+        </a>
+
+        <a href="https://www.instagram.com/deepu_up50_/"
+            target="_blank"
+            rel="noopener noreferrer">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+    </div>
+
+    <p class="copyright">
+
+        © 2026 Deepak Prajapati. All Rights Reserved.
+
+    </p>
+
+</footer>
+
+<!-- ================= AI POPUP ================= -->
+
+<div class="ai-popup" id="aiPopup">
+
+    <div class="ai-box">
+
+        <span class="close-ai">&times;</span>
+
+        <h2>🤖 Hanuman AI</h2>
+
+        <p>
+            Hello 👋<br><br>
+
+            Welcome to Deepak Prajapati's Portfolio.
+
+            Click below to explore.
+        </p>
+
+        <div class="ai-links">
+
+    <a href="#about" class="ai-link" data-message="This section tells you about Deepak Prajapati and his journey.">
+        About Me
+    </a>
+
+    <a href="#skills" class="ai-link" data-message="These are Deepak's technical skills including Python, HTML, CSS and JavaScript.">
+        Skills
+    </a>
+
+    <a href="#projects" class="ai-link" data-message="Here you can explore Deepak's projects and practical work.">
+        Projects
+    </a>
+
+    <a href="#education" class="ai-link" data-message="This section shows Deepak's educational journey and achievements.">
+        Education
+    </a>
+
+    <a href="#contact" class="ai-link" data-message="You can contact Deepak using the information provided here.">
+        Contact
+    </a>
+
+</div>
+
+    </div>
+
+</div>
+
+<div class="cursor-glow"></div>
+
+<div id="particles"></div>
+
+<script src="script.js"></script>
+
+<!-- ==========================
+        CUSTOM CURSOR
+========================== -->
+
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
 
 </body>
+
 </html>
